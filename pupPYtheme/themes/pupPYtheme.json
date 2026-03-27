@@ -1,0 +1,210 @@
+{
+    "name": "pupPYtheme",
+    "type": "dark",
+    "colors": {
+        "editor.background": "#000000",
+        "editor.foreground": "#ff0044",
+        "editorCursor.foreground": "#ffff00",
+    "editor.selectionBackground": "#00ffff66",
+    "editor.lineHighlightBackground": "#1a1a1a",
+    "editorLineNumber.foreground": "#ff00ff",
+        "editorGutter.modifiedBackground": "#ffcc00",
+        "editorGutter.addedBackground": "#00ff00",
+        "editorGutter.deletedBackground": "#ff0000",
+        "activityBar.background": "#000000",
+        "sideBar.background": "#000000",
+        "sideBar.foreground": "#00ffff",
+        "tab.activeBackground": "#333333",
+        "tab.inactiveBackground": "#000000",
+        "tab.activeForeground": "#ff0044",
+        "tab.inactiveForeground": "#666666",
+        "tab.border": "#00ffff",
+        "terminal.background": "#000000",
+        "terminal.foreground": "#ff0044",
+        "statusBar.background": "#000000",
+        "statusBar.foreground": "#ff0044",
+        "statusBar.debuggingBackground": "#ff00ff",
+        "statusBar.debuggingForeground": "#000000",
+        "editor.findMatchBackground": "#ffff00aa",
+        "editor.findMatchHighlightBackground": "#ff00ffaa",
+        "editorBracketMatch.background": "#ffffff88"
+    },
+    "tokenColors": [
+        {
+            "scope": "keyword",
+            "settings": { "foreground": "#ff00ff" }
+        },
+        {
+            "scope": "keyword.control",
+            "settings": { "foreground": "#00ffff" }
+        },
+        {
+            "scope": "keyword.operator",
+            "settings": { "foreground": "#39ff14" }
+        },
+        {
+            "scope": "keyword.other",
+            "settings": { "foreground": "#fffb00" }
+        },
+        {
+            "scope": "keyword.declaration",
+            "settings": { "foreground": "#ff00cc" }
+        },
+        {
+            "scope": "keyword.return",
+            "settings": { "foreground": "#00ffea" }
+        },
+        {
+            "scope": "keyword.import",
+            "settings": { "foreground": "#ff0099" }
+        },
+        {
+            "scope": "keyword.function",
+            "settings": { "foreground": "#00ff99" }
+        },
+        {
+            "scope": "keyword.class",
+            "settings": { "foreground": "#ff6600" }
+        },
+        {
+            "scope": "keyword.this",
+            "settings": { "foreground": "#00bfff" }
+        },
+        {
+            "scope": "function",
+            "settings": { "foreground": "#ffff00" }
+        },
+        {
+            "scope": "variable",
+            "settings": { "foreground": "#00ff00" }
+        },
+        {
+            "scope": "string",
+            "settings": { "foreground": "#44ffff" }
+        },
+        {
+            "scope": "number",
+            "settings": { "foreground": "#ff8800" }
+        },
+        {
+            "scope": "comment",
+            "settings": { "foreground": "#fffefe" }
+        },
+        {
+            "scope": "operator",
+            "settings": { "foreground": "#ffffff" }
+        },
+        {
+            "scope": "punctuation.bracket",
+            "settings": { "foreground": "#ff00ff" }
+        },
+        {
+            "scope": "keyword.control.import.python",
+            "settings": { "foreground": "#00ffff" }
+        },
+        {
+            "scope": "keyword.control.flow.python",
+            "settings": { "foreground": "#ff44ff" }
+        },
+        {
+            "scope": "keyword.control.exception.python",
+            "settings": { "foreground": "#fffb00" }
+        },
+        {
+            "scope": "keyword.control.function.python",
+            "settings": { "foreground": "#00ff99" }
+        },
+        {
+            "scope": "keyword.control.class.python",
+            "settings": { "foreground": "#ff6600" }
+        },
+        {
+            "scope": "keyword.control.return.python",
+            "settings": { "foreground": "#00ffea" }
+        },
+        {
+            "scope": "keyword.control.async.python",
+            "settings": { "foreground": "#39ff14" }
+        },
+        {
+            "scope": "storage.type.python",
+            "settings": { "foreground": "#ff00cc" }
+        },
+        {
+            "scope": "storage.modifier.global.python",
+            "settings": { "foreground": "#ff0099" }
+        },
+        {
+            "scope": "entity.name.function",
+            "settings": { "foreground": "#ffff00", "fontStyle": "bold" }
+        },
+        {
+            "scope": "entity.name.class",
+            "settings": { "foreground": "#ff6600", "fontStyle": "bold" }
+        },
+        {
+            "scope": "entity.name.type",
+            "settings": { "foreground": "#ff00cc" }
+        },
+        {
+            "scope": "support.function",
+            "settings": { "foreground": "#00ff99" }
+        },
+        {
+            "scope": "support.type",
+            "settings": { "foreground": "#39ff14" }
+        },
+        {
+            "scope": "constant.language",
+            "settings": { "foreground": "#ff00cc" }
+        },
+        {
+            "scope": "constant.numeric",
+            "settings": { "foreground": "#ff8800", "fontStyle": "bold" }
+        },
+        {
+            "scope": "string.quoted",
+            "settings": { "foreground": "#00ffff" }
+        },
+        {
+            "scope": "string.interpolated",
+            "settings": { "foreground": "#00bfff" }
+        },
+        {
+            "scope": "variable.parameter",
+            "settings": { "foreground": "#fffb00" }
+        },
+        {
+            "scope": "variable.language.self.python",
+            "settings": { "foreground": "#ff00ff", "fontStyle": "italic" }
+        },
+        {
+            "scope": "punctuation.definition.string",
+            "settings": { "foreground": "#00ffff" }
+        },
+        {
+            "scope": "punctuation.separator",
+            "settings": { "foreground": "#ff0044" }
+        },
+        {
+            "scope": "meta.function-call",
+            "settings": { "foreground": "#ffff00" }
+        },
+        {
+            "scope": "meta.class",
+            "settings": { "foreground": "#ff6600" }
+        },
+        {
+            "scope": "invalid",
+            "settings": { "foreground": "#ff0000", "fontStyle": "bold underline" }
+        },
+        {
+            "scope": "markup.bold",
+            "settings": { "foreground": "#ff0044", "fontStyle": "bold" }
+        },
+        {
+            "scope": "markup.italic",
+            "settings": { "foreground": "#ff0044", "fontStyle": "italic" }
+        }
+    ]
+}
